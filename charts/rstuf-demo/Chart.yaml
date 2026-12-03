@@ -7,10 +7,10 @@ maintainers:
 
 dependencies:
   - name: rstuf-api
-    version: 0.2.5
+    version: 0.3.0
     repository: "https://repository-service-tuf.github.io/helm-charts"
   - name: rstuf-worker
-    version: 0.4.3
+    version: 0.5.0
     repository: "https://repository-service-tuf.github.io/helm-charts"
   - name: postgres
     version: 0.19.6
